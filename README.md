@@ -101,8 +101,8 @@ $ ./workflow --role="QA + Business Analyst"
 ### GitHub Activity & Core Stack
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vishnu-varthan63&show_icons=true&hide_border=true&bg_color=1A1625&title_color=F3D35B&icon_color=A78BFA&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=vishnu-varthan63&hide_border=true&background=1A1625&ring=F3D35B&fire=F3D35B&currStreakLabel=A78BFA&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
+  <img height="170" src="./assets/scorecard.svg" alt="QA and Analytics Engineering Scorecard" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=vishnu-varthan63&hide_border=true&background=1A1625&ring=F3D35B&fire=F3D35B&currStreakLabel=F3D35B&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CBD5E1" alt="GitHub Streak" />
 </div>
 
 <br/>
