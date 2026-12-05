@@ -31,7 +31,7 @@
 
   <!-- Name & Role -->
   <text x="34" y="84" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5">Vishnuvarthan Senthilkumar</text>
-  <text x="34" y="114" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="500">Application Test Engineer (QA)  &bull;  Business &amp; Data Analyst  &bull;  VIT-AP University &bull; AIESEC</text>
+  <text x="34" y="114" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="500">Application Test Engineer (QA)  &#8226;  Business &amp; Data Analyst  &#8226;  VIT-AP University  &#8226;  AIESEC</text>
 
   <!-- Accent divider -->
   <rect x="34" y="133" width="64" height="3.5" rx="2" fill="#F3D35B"/>
